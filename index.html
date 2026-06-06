@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lads Christmas Curry 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Mulish:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #1a0a04;
+    --bg2: #261208;
+    --card: #2e1a0c;
+    --card2: #3a2210;
+    --border: #4a2e14;
+    --border-light: #6b4020;
+    --gold: #e8a020;
+    --gold2: #f5c040;
+    --gold-light: rgba(232,160,32,0.15);
+    --gold-border: rgba(232,160,32,0.35);
+    --red: #c0392b;
+    --red-light: rgba(192,57,43,0.15);
+    --text: #fdf0e0;
+    --text-mid: #c4956a;
+    --text-soft: #7a5535;
+    --shadow: 0 4px 32px rgba(0,0,0,0.4);
+    --shadow-lg: 0 12px 60px rgba(0,0,0,0.5);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Mulish', sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* ── Animated snow ── */
+  .snow-container {
+    position: fixed; inset: 0;
+    pointer-events: none; z-index: 0; overflow: hidden;
+  }
+  .snowflake {
+    position: absolute;
+    top: -20px;
+    color: rgba(220,60,40,0.5);
+    font-size: 12px;
+    animation: fall linear infinite;
+    user-select: none;
+  }
+  @keyframes fall {
+    to { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+  }
+
+  /* Warm glow top */
+  .glow-top {
+    position: fixed; top: -200px; left: 50%;
+    transform: translateX(-50%);
+    width: 900px; height: 500px;
+    background: radial-gradient(ellipse, rgba(232,120,32,0.12) 0%, transparent 65%);
+    pointer-events: none; z-index: 0;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    position: relative; z-index: 1;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    text-align: center;
+    padding: 20px 24px 8px;
+    border-bottom: 1px solid var(--border);
+    background: linear-gradient(180deg, rgba(212,168,68,0.03) 0%, transparent 60%);
+  }
+
+  .hero-emojis {
+    font-size: clamp(36px, 8vw, 64px);
+    letter-spacing: 0.15em;
+    margin-bottom: 8px;
+    animation: fadeDown 0.8s ease 0.1s both;
+    filter: drop-shadow(0 0 12px rgba(232,160,32,0.4));
+  }
+
+  .hero-eyebrow {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: var(--gold-light); border: 1px solid var(--gold-border);
+    border-radius: 40px; padding: 5px 18px; margin-bottom: 12px;
+    font-size: 11px; font-weight: 700; letter-spacing: 0.22em;
+    text-transform: uppercase; color: var(--gold);
+    animation: fadeDown 0.8s ease 0.2s both;
+  }
+
+  @keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-12px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .hero-title {
+    font-family: 'Playfair Display', serif;
+    line-height: 0.92;
+    margin-bottom: 6px;
+    animation: fadeDown 0.8s ease 0.4s both;
+  }
+  .hero-title .line1 {
+    font-size: clamp(28px, 7vw, 56px);
+    font-weight: 400;
+    color: var(--text-mid);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    display: block;
+  }
+  .hero-title .line2 {
+    font-size: clamp(52px, 14vw, 120px);
+    font-weight: 900;
+    color: var(--text);
+    letter-spacing: -0.02em;
+    display: block;
+    text-shadow: 0 0 80px rgba(212,168,68,0.2);
+  }
+  .hero-title .line3 {
+    font-size: clamp(36px, 9vw, 76px);
+    font-weight: 400;
+    font-style: italic;
+    color: var(--gold);
+    display: block;
+    margin-top: 4px;
+  }
+
+  .hero-ornament {
+    font-size: 28px;
+    letter-spacing: 0.4em;
+    margin: 20px 0;
+    opacity: 0.6;
+    animation: fadeDown 0.8s ease 0.6s both;
+  }
+
+  .hero-desc {
+    font-size: 14px; font-weight: 300;
+    color: var(--text-mid); max-width: 380px;
+    line-height: 1.8; margin-bottom: 8px;
+    animation: fadeDown 0.8s ease 0.7s both;
+  }
+
+    50% { transform: translateX(-50%) translateY(6px); }
+  }
+
+  /* ── DATES SECTION ── */
+  .section {
+    position: relative; z-index: 1;
+    max-width: 900px; margin: 0 auto;
+    padding: 8px 20px 24px;
+  }
+
+  .section-heading {
+    text-align: center; margin-bottom: 12px;
+  }
+  .section-heading .eyebrow {
+    font-size: 11px; font-weight: 700; letter-spacing: 0.25em;
+    text-transform: uppercase; color: var(--gold); margin-bottom: 8px;
+  }
+  .section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 5vw, 44px); font-weight: 700;
+    color: var(--text);
+  }
+  .section-heading .rule {
+    display: flex; align-items: center; gap: 14px;
+    margin: 14px auto 0; max-width: 240px;
+  }
+  .section-heading .rule::before, .section-heading .rule::after {
+    content: ''; flex: 1; height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold-border), transparent);
+  }
+  .section-heading .rule span { color: var(--gold); font-size: 14px; }
+
+  /* ── Top pick banner ── */
+  .top-pick-wrap {
+    position: relative; z-index: 1;
+    background: linear-gradient(135deg, var(--card2) 0%, var(--card) 100%);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border-light);
+    padding: 18px 24px;
+  }
+  .top-pick-inner {
+    max-width: 900px; margin: 0 auto;
+    display: flex; align-items: center; gap: 20px; flex-wrap: wrap;
+  }
+  .top-pick-left { flex: 1; min-width: 0; }
+  .top-pick-eyebrow {
+    font-size: 10px; font-weight: 700; letter-spacing: 0.2em;
+    text-transform: uppercase; color: var(--gold); margin-bottom: 3px;
+  }
+  .top-pick-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px; font-weight: 900; color: var(--text);
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .top-pick-votes {
+    display: flex; flex-direction: column; align-items: center;
+    background: var(--gold-light); border: 1px solid var(--gold-border);
+    border-radius: 10px; padding: 10px 18px; flex-shrink: 0;
+  }
+  .top-pick-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px; font-weight: 900; color: var(--gold); line-height: 1;
+  }
+  .top-pick-label {
+    font-size: 11px; color: var(--text-mid); font-weight: 600;
+    letter-spacing: 0.1em; text-transform: uppercase; margin-top: 2px;
+  }
+  .top-pick-runners {
+    display: flex; flex-direction: column; gap: 4px; flex-shrink: 0;
+  }
+  .runner-item {
+    display: flex; align-items: center; gap: 8px;
+    font-size: 12px; color: var(--text-mid);
+  }
+  .runner-dot {
+    width: 5px; height: 5px; border-radius: 50%;
+    background: var(--border-light); flex-shrink: 0;
+  }
+  .runner-name { font-weight: 500; }
+  .runner-count { color: var(--text-soft); font-size: 11px; }
+
+  /* ── Date grid ── */
+  .date-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+
+  .date-tile {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+  }
+  .date-tile:hover { transform: translateY(-3px); border-color: var(--border-light); box-shadow: var(--shadow-lg); }
+  .date-tile.top-date {
+    border-color: var(--gold-border);
+    box-shadow: var(--shadow), 0 0 30px rgba(212,168,68,0.1);
+  }
+
+  /* Top colour strip */
+  .tile-strip {
+    height: 4px;
+    background: var(--border-light);
+    transition: background 0.3s;
+  }
+  .date-tile.top-date .tile-strip { background: linear-gradient(90deg, var(--gold), var(--gold2)); }
+
+  .tile-body { padding: 20px; }
+
+  .tile-month {
+    font-size: 10px; font-weight: 700; letter-spacing: 0.2em;
+    text-transform: uppercase; color: var(--text-soft); margin-bottom: 4px;
+  }
+  .date-tile.top-date .tile-month { color: var(--gold); }
+
+  .tile-date {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px; font-weight: 900;
+    line-height: 1; color: var(--text); margin-bottom: 4px;
+  }
+  .date-tile.top-date .tile-date { color: var(--gold); }
+
+  .tile-dow {
+    font-size: 12px; color: var(--text-soft); font-weight: 300; margin-bottom: 16px;
+  }
+
+  /* Progress bar */
+  .tile-bar-track {
+    height: 3px; background: var(--border-light);
+    border-radius: 2px; overflow: hidden; margin-bottom: 14px;
+  }
+  .tile-bar-fill {
+    height: 100%; background: var(--gold);
+    border-radius: 2px; transition: width 0.5s ease;
+  }
+
+  .tile-count {
+    display: flex; align-items: baseline; gap: 6px; margin-bottom: 12px;
+  }
+  .tile-count-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px; font-weight: 700; line-height: 1;
+    color: var(--text-soft);
+  }
+  .date-tile.top-date .tile-count-num { color: var(--gold); }
+  .tile-count-label { font-size: 12px; color: var(--text-soft); font-weight: 300; }
+
+  /* Name chips inside tile */
+  .tile-names {
+    display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 16px; min-height: 28px;
+  }
+  .tile-chip {
+    font-size: 11px; color: var(--text-mid);
+    background: rgba(255,255,255,0.04); border: 1px solid var(--border-light);
+    padding: 3px 8px; border-radius: 20px;
+  }
+  .tile-empty { font-size: 12px; color: var(--border-light); font-style: italic; }
+
+  .tile-btn {
+    display: block; width: 100%;
+    background: var(--gold-light); border: 1px solid var(--gold-border);
+    color: var(--gold); padding: 10px;
+    font-family: 'Mulish', sans-serif; font-size: 12px; font-weight: 700;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    border-radius: 8px; cursor: pointer; transition: all 0.15s;
+    text-align: center;
+  }
+  .tile-btn:hover { background: var(--gold); color: var(--bg); }
+
+  .top-badge {
+    display: inline-flex; align-items: center; gap: 5px;
+    background: var(--gold-light); border: 1px solid var(--gold-border);
+    border-radius: 20px; padding: 3px 10px; margin-bottom: 10px;
+    font-size: 10px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--gold);
+  }
+
+  /* ── Venue section ── */
+  .venue-wrap {
+    position: relative; z-index: 1;
+    max-width: 900px; margin: 0 auto;
+    padding: 0 20px 120px;
+  }
+
+  .venue-board {
+    background: var(--card2);
+    border: 1px solid var(--border-light);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+  }
+
+  .venue-board-header {
+    background: linear-gradient(135deg, rgba(212,168,68,0.08) 0%, transparent 100%);
+    border-bottom: 1px solid var(--border);
+    padding: 24px 28px;
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 16px; flex-wrap: wrap;
+  }
+
+  .venue-board-title {
+    display: flex; align-items: center; gap: 14px;
+  }
+  .venue-board-icon { font-size: 28px; }
+  .venue-board-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px; font-weight: 700; color: var(--text);
+  }
+  .venue-board-sub { font-size: 12px; color: var(--text-soft); margin-top: 2px; font-weight: 300; }
+
+  .suggest-btn {
+    background: var(--gold); border: none; color: var(--bg);
+    padding: 10px 20px; font-family: 'Mulish', sans-serif;
+    font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+    border-radius: 8px; cursor: pointer; transition: all 0.15s;
+    white-space: nowrap;
+    box-shadow: 0 0 20px rgba(212,168,68,0.2);
+  }
+  .suggest-btn:hover { background: var(--gold2); box-shadow: 0 0 30px rgba(212,168,68,0.4); }
+
+  .venue-board-body { padding: 8px 0; }
+
+  .venue-empty-state {
+    text-align: center; padding: 40px 24px;
+    font-size: 14px; color: var(--text-soft); font-style: italic;
+  }
+  .venue-empty-state .icon { font-size: 32px; display: block; margin-bottom: 10px; }
+
+  .venue-row {
+    display: flex; align-items: center; gap: 16px;
+    padding: 14px 28px;
+    border-bottom: 1px solid var(--border);
+    transition: background 0.15s;
+  }
+  .venue-row:last-child { border-bottom: none; }
+  .venue-row:hover { background: rgba(255,255,255,0.02); }
+  .venue-row.top-venue { background: rgba(212,168,68,0.04); }
+
+  .venue-rank {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px; font-weight: 700;
+    color: var(--border-light); min-width: 28px; text-align: center; flex-shrink: 0;
+  }
+  .venue-row.top-venue .venue-rank { color: var(--gold); }
+
+  .venue-name {
+    font-size: 16px; font-weight: 600; color: var(--text); flex: 1;
+  }
+  .venue-row.top-venue .venue-name { color: var(--gold); }
+
+  .venue-who { font-size: 12px; color: var(--text-soft); flex-shrink: 0; }
+
+  .venue-badge {
+    font-size: 11px; font-weight: 700;
+    background: var(--gold-light); border: 1px solid var(--gold-border);
+    color: var(--gold); padding: 3px 10px; border-radius: 20px; flex-shrink: 0;
+  }
+
+  /* ── Loading ── */
+  .loading-overlay {
+    position: fixed; inset: 0; background: var(--bg);
+    display: flex; align-items: center; justify-content: center;
+    z-index: 900; flex-direction: column; gap: 16px;
+  }
+  .loading-overlay.hidden { display: none; }
+  .spinner {
+    width: 32px; height: 32px;
+    border: 2px solid var(--border-light);
+    border-top-color: var(--gold);
+    border-radius: 50%; animation: spin 0.7s linear infinite;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .loading-overlay p { font-size: 13px; color: var(--text-soft); letter-spacing: 0.15em; }
+
+  /* ── Modal ── */
+  .modal-bg {
+    display: none; position: fixed; inset: 0;
+    background: rgba(0,0,0,0.85); backdrop-filter: blur(8px);
+    z-index: 500; align-items: center; justify-content: center; padding: 20px;
+  }
+  .modal-bg.visible { display: flex; }
+
+  .modal {
+    background: var(--card2); border: 1px solid var(--border-light);
+    border-radius: 16px; padding: 28px;
+    max-width: 460px; width: 100%;
+    box-shadow: var(--shadow-lg);
+    animation: slideUp 0.22s ease;
+  }
+  @keyframes slideUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .modal-eyebrow {
+    font-size: 10px; font-weight: 700; letter-spacing: 0.25em;
+    text-transform: uppercase; color: var(--gold); margin-bottom: 4px;
+  }
+  .modal h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px; font-weight: 700; color: var(--text); margin-bottom: 20px;
+  }
+  .modal-section-label {
+    font-size: 10px; font-weight: 700; letter-spacing: 0.2em;
+    text-transform: uppercase; color: var(--text-soft);
+    margin-bottom: 10px; margin-top: 16px;
+  }
+  .modal-section-label:first-of-type { margin-top: 0; }
+
+  .name-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 8px; }
+  .name-btn {
+    background: var(--bg2); border: 1px solid var(--border-light);
+    color: var(--text-mid); padding: 9px 8px;
+    font-family: 'Mulish', sans-serif; font-size: 12px;
+    text-align: center; border-radius: 7px; cursor: pointer; transition: all 0.12s;
+  }
+  .name-btn:hover { border-color: var(--gold); color: var(--gold); background: var(--gold-light); }
+  .name-btn.selected { background: var(--gold-light); border-color: var(--gold); color: var(--gold); font-weight: 700; }
+
+  .add-name-row { display: flex; gap: 6px; margin-top: 8px; margin-bottom: 20px; }
+  .add-name-input {
+    flex: 1; background: var(--bg2); border: 1px solid var(--border-light);
+    color: var(--text); padding: 8px 12px;
+    font-family: 'Mulish', sans-serif; font-size: 13px;
+    border-radius: 7px; outline: none; transition: border-color 0.15s;
+  }
+  .add-name-input::placeholder { color: var(--text-soft); }
+  .add-name-input:focus { border-color: var(--gold); }
+  .add-name-btn {
+    background: var(--gold-light); border: 1px solid var(--gold-border);
+    color: var(--gold); padding: 8px 14px;
+    font-family: 'Mulish', sans-serif; font-size: 13px; font-weight: 700;
+    border-radius: 7px; cursor: pointer; transition: all 0.12s; white-space: nowrap;
+  }
+  .add-name-btn:hover { background: var(--gold); color: var(--bg); }
+
+  .modal-actions { display: flex; gap: 8px; justify-content: flex-end; }
+  .btn-cancel {
+    background: transparent; border: 1px solid var(--border-light); color: var(--text-soft);
+    padding: 10px 18px; font-family: 'Mulish', sans-serif; font-size: 13px;
+    border-radius: 7px; cursor: pointer; transition: all 0.12s;
+  }
+  .btn-cancel:hover { border-color: var(--text-mid); color: var(--text); }
+  .btn-confirm {
+    background: var(--gold); border: 1px solid var(--gold); color: var(--bg);
+    padding: 10px 22px; font-family: 'Mulish', sans-serif; font-size: 13px; font-weight: 700;
+    border-radius: 7px; cursor: pointer; transition: all 0.12s;
+    display: flex; align-items: center; gap: 6px;
+  }
+  .btn-confirm:hover { background: var(--gold2); }
+  .btn-confirm:disabled { opacity: 0.5; cursor: not-allowed; }
+
+  .curry-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 7px; margin-bottom: 4px;
+  }
+  .curry-btn {
+    background: var(--bg2); border: 1px solid var(--border-light);
+    color: var(--text-mid); padding: 10px 8px;
+    font-family: 'Mulish', sans-serif; font-size: 13px; font-weight: 500;
+    text-align: center; border-radius: 7px; cursor: pointer; transition: all 0.12s;
+  }
+  .curry-btn:hover { border-color: var(--gold); color: var(--gold); background: var(--gold-light); }
+  .curry-btn.selected { background: var(--gold-light); border-color: var(--gold); color: var(--gold); font-weight: 700; }
+
+  .venue-input {
+    width: 100%; background: var(--bg2); border: 1px solid var(--border-light);
+    color: var(--text); padding: 10px 14px;
+    font-family: 'Mulish', sans-serif; font-size: 14px;
+    border-radius: 7px; outline: none; transition: border-color 0.15s; margin-bottom: 6px;
+  }
+  .venue-input::placeholder { color: var(--text-soft); }
+  .venue-input:focus { border-color: var(--gold); }
+  .venue-hint { font-size: 11px; color: var(--text-soft); margin-bottom: 20px; }
+
+  .nominator-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 20px; }
+  .nominator-btn {
+    background: var(--bg2); border: 1px solid var(--border-light);
+    color: var(--text-mid); padding: 8px 6px;
+    font-family: 'Mulish', sans-serif; font-size: 12px;
+    text-align: center; border-radius: 7px; cursor: pointer; transition: all 0.12s;
+  }
+  .nominator-btn:hover { border-color: var(--gold); color: var(--gold); background: var(--gold-light); }
+  .nominator-btn.selected { background: var(--gold-light); border-color: var(--gold); color: var(--gold); font-weight: 700; }
+
+  /* ── Bottom bar ── */
+  .bottom-bar {
+    position: fixed; bottom: 0; left: 0; right: 0;
+    background: rgba(8,15,9,0.97); backdrop-filter: blur(12px);
+    border-top: 1px solid var(--border-light);
+    padding: 12px 24px;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    z-index: 100; flex-wrap: wrap;
+  }
+  .summary-text { font-size: 12px; color: var(--text-soft); }
+  .summary-text strong { color: var(--text); }
+  .btn-share {
+    background: var(--gold); border: none; color: var(--bg);
+    padding: 8px 20px; font-family: 'Mulish', sans-serif;
+    font-size: 12px; font-weight: 700; border-radius: 7px; cursor: pointer; transition: all 0.12s;
+  }
+  .btn-share:hover { background: var(--gold2); }
+
+  /* ── Toast ── */
+  .toast {
+    position: fixed; bottom: 68px; left: 50%; transform: translateX(-50%);
+    background: var(--card2); border: 1px solid var(--gold-border); color: var(--text);
+    padding: 10px 18px; border-radius: 8px; font-size: 13px;
+    z-index: 600; opacity: 0; transition: opacity 0.2s; pointer-events: none; white-space: nowrap;
+    box-shadow: var(--shadow-lg);
+  }
+  .toast.show { opacity: 1; }
+
+  @media (max-width: 600px) {
+    .date-grid { grid-template-columns: 1fr; }
+    .venue-board-header { flex-direction: column; align-items: flex-start; }
+  }
+</style>
+</head>
+<body>
+
+<div class="snow-container" id="snowContainer"></div>
+<div class="glow-top"></div>
+
+<div class="loading-overlay" id="loadingOverlay">
+  <div class="spinner"></div>
+  <p>Heating up the naan... 🎅🍺🍛</p>
+</div>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="hero-emojis">🎅🍺🍺🎅</div>
+  <div class="hero-eyebrow">🎄 Annual Tradition · Est. Always 🎄</div>
+  <div class="hero-title">
+    <span class="line1">The Lads</span>
+    <span class="line2">Christmas</span>
+    <span class="line3">Curry Night</span>
+  </div>
+  <div class="hero-ornament">🎅 🍺 🍛 🍺 🎅</div>
+  <p class="hero-desc">Beer. Curry. Banter. The annual ritual returns. Pick your date, nominate a restaurant, and let's get the booking in.</p>
+
+</section>
+
+<!-- ── TOP PICK BANNER ── -->
+<div class="top-pick-wrap" id="topPickWrap" style="display:none">
+  <div class="top-pick-inner">
+    <div class="top-pick-left">
+      <div class="top-pick-eyebrow">🍛 Current top pick</div>
+      <div class="top-pick-name" id="topPickName">—</div>
+    </div>
+    <div class="top-pick-votes">
+      <div class="top-pick-num" id="topPickNum">0</div>
+      <div class="top-pick-label">vote<span id="topPickPlural">s</span></div>
+    </div>
+    <div class="top-pick-runners" id="topPickRunners"></div>
+  </div>
+</div>
+
+<!-- ── DATES ── -->
+<div class="section" id="dates">
+  <div class="section-heading">
+    <div class="eyebrow">🎅 Step 1</div>
+    <h2>When are we going?</h2>
+    <div class="rule"><span>✦</span></div>
+  </div>
+  <div class="date-grid" id="dateGrid"></div>
+</div>
+
+<!-- ── VENUES ── -->
+<div class="venue-wrap" id="venues">
+  <div class="section-heading" style="padding-top:0; margin-bottom:28px">
+    <div class="eyebrow">🍺 Step 2</div>
+    <h2>Where are we going?</h2>
+    <div class="rule"><span>✦</span></div>
+  </div>
+  <div class="venue-board">
+    <div class="venue-board-header">
+      <div class="venue-board-title">
+        <span class="venue-board-icon">🎅</span>
+        <div>
+          <div class="venue-board-name">Curry House Suggestions</div>
+          <div class="venue-board-sub">Nominate your favourite — the lads will decide</div>
+        </div>
+      </div>
+      <button class="suggest-btn" onclick="openVenueModal()">+ Nominate a place</button>
+    </div>
+    <div class="venue-board-body" id="venueBoard">
+      <div class="venue-empty-state">
+        <span class="icon">🍛</span>
+        No nominations yet — where do you fancy?
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Availability modal -->
+<div class="modal-bg" id="availModal" onclick="closeModalOutside(event,'availModal')">
+  <div class="modal">
+    <div class="modal-eyebrow">Availability</div>
+    <h2 id="availTitle"></h2>
+    <div class="modal-section-label">Who's in?</div>
+    <div class="name-grid" id="nameGrid"></div>
+    <div class="add-name-row">
+      <input class="add-name-input" id="newNameInput" placeholder="Add a name…" onkeydown="handleAddName(event)"/>
+      <button class="add-name-btn" onclick="addNewName()">+ Add</button>
+    </div>
+    <div class="modal-actions">
+      <button class="btn-cancel" onclick="closeModal('availModal')">Cancel</button>
+      <button class="btn-confirm" id="availConfirmBtn" onclick="confirmAvail()">
+        <span id="availConfirmLabel">Save ✓</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Venue modal -->
+<div class="modal-bg" id="venueModal" onclick="closeModalOutside(event,'venueModal')">
+  <div class="modal">
+    <div class="modal-eyebrow">Curry house nomination</div>
+    <h2>Where should we go? 🍛</h2>
+    <div class="modal-section-label">Pick a curry house</div>
+    <div class="curry-grid" id="curryGrid">
+      <button class="curry-btn" onclick="selectCurry('MyDelhi')">MyDelhi</button>
+      <button class="curry-btn" onclick="selectCurry('Khai Khai')">Khai Khai</button>
+      <button class="curry-btn" onclick="selectCurry('Dakwala')">Dakwala</button>
+      <button class="curry-btn" onclick="selectCurry('Sashins')">Sashins</button>
+      <button class="curry-btn" onclick="selectCurry('Simla')">Simla</button>
+      <button class="curry-btn" onclick="selectCurry('Dabbawal')">Dabbawal</button>
+    </div>
+    <div class="modal-section-label" style="margin-top:12px">Or type your own</div>
+    <input class="venue-input" id="venueNameInput" placeholder="Other suggestion…"/>
+    <p class="venue-hint">Tap a name above or type your own below.</p>
+    <div class="modal-section-label">Your name</div>
+    <div class="nominator-grid" id="nominatorGrid"></div>
+    <div class="modal-actions">
+      <button class="btn-cancel" onclick="closeModal('venueModal')">Cancel</button>
+      <button class="btn-confirm" id="venueConfirmBtn" onclick="confirmVenue()">
+        <span id="venueConfirmLabel">Nominate 🍛</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="bottom-bar">
+  <div class="summary-text" id="summaryText">Loading...</div>
+  <button class="btn-share" onclick="copyLink()">📋 Copy link</button>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+// ── Snow ──
+(function(){
+  const c = document.getElementById('snowContainer');
+  const flakes = ['❄','✦','·','*'];
+  for(let i = 0; i < 30; i++){
+    const s = document.createElement('span');
+    s.className = 'snowflake';
+    s.textContent = flakes[Math.floor(Math.random()*flakes.length)];
+    s.style.left = Math.random()*100 + 'vw';
+    s.style.fontSize = (8 + Math.random()*10) + 'px';
+    s.style.opacity = 0.2 + Math.random()*0.4;
+    const dur = 8 + Math.random()*12;
+    s.style.animation = `fall ${dur}s linear ${Math.random()*dur*-1}s infinite`;
+    c.appendChild(s);
+  }
+})();
+
+const SUPABASE_URL = 'https://rdzuljtuoewzsgxlbxsl.supabase.co';
+const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJkenVsanR1b2V3enNneGxieHNsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODA3NTM5NzMsImV4cCI6MjA5NjMyOTk3M30.fauRujEu-FSk9XtIZXgqv7Zi6fTVyPwNEhIbEg5hYZs';
+
+let NAMES = ['Jordan','Scott','Knighty','Nathan','Joe','Martin','Dewson','Anth','Brown','Inch','Johnny','Stevie','Graeme'];
+
+const DATES = [
+  { date: '2026-11-21', label: '21 Nov', day: '21', mo: 'Nov', month: 'November', full: 'Saturday 21st November' },
+  { date: '2026-11-28', label: '28 Nov', day: '28', mo: 'Nov', month: 'November', full: 'Saturday 28th November' },
+  { date: '2026-12-05', label: '5 Dec',  day: '5',  mo: 'Dec', month: 'December', full: 'Saturday 5th December' },
+  { date: '2026-12-12', label: '12 Dec', day: '12', mo: 'Dec', month: 'December', full: 'Saturday 12th December' },
+  { date: '2026-12-19', label: '19 Dec', day: '19', mo: 'Dec', month: 'December', full: 'Saturday 19th December' },
+];
+
+let avail = {};
+let globalVenues = [];
+DATES.forEach(d => { avail[d.date] = new Set(); });
+
+let modalDate = null;
+let modalSelectedNames = new Set();
+let venueNominator = null;
+
+async function dbFetch(path, options = {}) {
+  if (SUPABASE_URL === 'YOUR_SUPABASE_URL') return null;
+  const { headers: extraHeaders, ...restOptions } = options;
+  const res = await fetch(`${SUPABASE_URL}/rest/v1/${path}`, {
+    ...restOptions,
+    headers: {
+      'apikey': SUPABASE_KEY,
+      'Authorization': `Bearer ${SUPABASE_KEY}`,
+      'Content-Type': 'application/json',
+      'Prefer': 'return=minimal',
+      ...(extraHeaders || {})
+    }
+  });
+  if (!res.ok) { const err = await res.text(); throw new Error(err); }
+  const text = await res.text();
+  return text ? JSON.parse(text) : null;
+}
+
+async function loadAll() {
+  if (SUPABASE_URL === 'YOUR_SUPABASE_URL') return;
+  const [availData, venueData, namesData] = await Promise.all([
+    dbFetch('curry_avail?select=name,date'),
+    dbFetch('curry_venues?select=venue_name,nominator'),
+    dbFetch('curry_names?select=name&order=id.asc')
+  ]);
+  DATES.forEach(d => { avail[d.date] = new Set(); });
+  if (availData) availData.forEach(r => { if (avail[r.date]) avail[r.date].add(r.name); });
+  if (venueData) venueData.forEach(r => { globalVenues.push({ name: r.venue_name, nominator: r.nominator }); });
+  if (namesData && namesData.length > 0) NAMES = namesData.map(r => r.name);
+}
+
+async function saveAvail(name, date) {
+  await dbFetch('curry_avail', {
+    method: 'POST',
+    headers: { 'Prefer': 'resolution=merge-duplicates,return=minimal' },
+    body: JSON.stringify({ name, date })
+  });
+}
+async function removeAvail(name, date) {
+  await dbFetch(`curry_avail?name=eq.${encodeURIComponent(name)}&date=eq.${encodeURIComponent(date)}`, { method: 'DELETE' });
+}
+async function saveVenue(venue_name, nominator) {
+  await dbFetch('curry_venues', { method: 'POST', body: JSON.stringify({ venue_name, nominator }) });
+}
+async function saveName(name) {
+  if (SUPABASE_URL === 'YOUR_SUPABASE_URL') return;
+  await dbFetch('curry_names', {
+    method: 'POST',
+    headers: { 'Prefer': 'resolution=merge-duplicates,return=minimal' },
+    body: JSON.stringify({ name })
+  });
+}
+
+function renderTopPickBanner() {
+  const tally = {};
+  globalVenues.forEach(v => {
+    const key = v.name.toLowerCase().trim();
+    if (!tally[key]) tally[key] = { display: v.name, count: 0 };
+    tally[key].count++;
+  });
+  const sorted = Object.values(tally).sort((a, b) => b.count - a.count);
+  const wrap = document.getElementById('topPickWrap');
+
+  if (sorted.length === 0) { wrap.style.display = 'none'; return; }
+
+  wrap.style.display = 'block';
+  document.getElementById('topPickName').textContent = sorted[0].display;
+  document.getElementById('topPickNum').textContent = sorted[0].count;
+  document.getElementById('topPickPlural').textContent = sorted[0].count === 1 ? '' : 's';
+
+  // Runners up
+  const runners = sorted.slice(1, 4);
+  document.getElementById('topPickRunners').innerHTML = runners.length > 0
+    ? runners.map(r => `<div class="runner-item"><span class="runner-dot"></span><span class="runner-name">${r.display}</span><span class="runner-count">${r.count}</span></div>`).join('')
+    : '';
+}
+
+function getTopDate() {
+  let top = null, topCount = 0;
+  DATES.forEach(d => { const c = avail[d.date].size; if (c > topCount) { topCount = c; top = d; } });
+  return topCount > 0 ? { d: top, count: topCount } : null;
+}
+
+function renderDateGrid() {
+  const grid = document.getElementById('dateGrid');
+  const maxV = Math.max(...DATES.map(d => avail[d.date].size), 1);
+  const top = getTopDate();
+  let lastMonth = '';
+  let html = '';
+
+  DATES.forEach(d => {
+    const names = [...avail[d.date]];
+    const count = names.length;
+    const isTop = top && top.d.date === d.date && count > 0;
+    const pct = Math.round((count / maxV) * 100);
+
+    // Month divider as a full-width label tile
+    if (d.month !== lastMonth) {
+      if (lastMonth !== '') html += `</div><div class="date-grid">`;
+      html = html === '' ? '<div class="date-grid">' : html;
+      lastMonth = d.month;
+    }
+
+    html += `
+    <div class="date-tile${isTop ? ' top-date' : ''}" id="tile-${d.date}">
+      <div class="tile-strip"></div>
+      <div class="tile-body">
+        ${isTop ? '<div class="top-badge">🏆 Most popular</div>' : ''}
+        <div class="tile-month">${d.month} 2026</div>
+        <div class="tile-date">${d.day}</div>
+        <div class="tile-dow">Saturday · ${d.label}</div>
+        <div class="tile-bar-track"><div class="tile-bar-fill" style="width:${pct}%"></div></div>
+        <div class="tile-count">
+          <span class="tile-count-num">${count}</span>
+          <span class="tile-count-label">${count === 1 ? 'lad' : 'lads'} available</span>
+        </div>
+        <div class="tile-names">
+          ${names.length > 0
+            ? names.map(n => `<span class="tile-chip">${n}</span>`).join('')
+            : '<span class="tile-empty">No votes yet</span>'
+          }
+        </div>
+        <button class="tile-btn" onclick="openAvailModal('${d.date}')">I'm in 🍺🎅</button>
+      </div>
+    </div>`;
+  });
+
+  grid.innerHTML = html + '</div>';
+  // Flatten — remove nested date-grids, just use the outer one
+  grid.innerHTML = DATES.map(d => {
+    const names = [...avail[d.date]];
+    const count = names.length;
+    const isTop = top && top.d.date === d.date && count > 0;
+    const pct = Math.round((count / maxV) * 100);
+    return `
+    <div class="date-tile${isTop ? ' top-date' : ''}" id="tile-${d.date}">
+      <div class="tile-strip"></div>
+      <div class="tile-body">
+        ${isTop ? '<div class="top-badge">🏆 Most popular</div>' : ''}
+        <div class="tile-month">${d.month} 2026</div>
+        <div class="tile-date">${d.day}</div>
+        <div class="tile-dow">Saturday · ${d.label}</div>
+        <div class="tile-bar-track"><div class="tile-bar-fill" style="width:${pct}%"></div></div>
+        <div class="tile-count">
+          <span class="tile-count-num">${count}</span>
+          <span class="tile-count-label">${count === 1 ? 'lad' : 'lads'} available</span>
+        </div>
+        <div class="tile-names">
+          ${names.length > 0
+            ? names.map(n => `<span class="tile-chip">${n}</span>`).join('')
+            : '<span class="tile-empty">No votes yet</span>'
+          }
+        </div>
+        <button class="tile-btn" onclick="openAvailModal('${d.date}')">I'm in 🍺🎅</button>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function renderVenueBoard() {
+  const board = document.getElementById('venueBoard');
+  const tally = {};
+  globalVenues.forEach(v => {
+    const key = v.name.toLowerCase().trim();
+    if (!tally[key]) tally[key] = { display: v.name, count: 0, nominators: [] };
+    tally[key].count++;
+    if (!tally[key].nominators.includes(v.nominator)) tally[key].nominators.push(v.nominator);
+  });
+  const sorted = Object.values(tally).sort((a, b) => b.count - a.count);
+  if (sorted.length === 0) {
+    board.innerHTML = `<div class="venue-empty-state"><span class="icon">🍛</span>No nominations yet — where do you fancy?</div>`;
+    return;
+  }
+  board.innerHTML = sorted.map((v, i) => `
+    <div class="venue-row${i === 0 ? ' top-venue' : ''}">
+      <span class="venue-rank">${i + 1}</span>
+      <span class="venue-name">${v.display}</span>
+      <span class="venue-who">${v.nominators.join(', ')}</span>
+      ${v.count > 1 ? `<span class="venue-badge">×${v.count}</span>` : ''}
+    </div>`).join('');
+}
+
+function openAvailModal(date) {
+  modalDate = date;
+  const d = DATES.find(x => x.date === date);
+  document.getElementById('availTitle').textContent = d.full;
+  modalSelectedNames = new Set(avail[date]);
+  renderNameGrid();
+  document.getElementById('availModal').classList.add('visible');
+}
+
+function renderNameGrid() {
+  document.getElementById('nameGrid').innerHTML = NAMES.map(n => {
+    const sel = modalSelectedNames.has(n);
+    return `<button class="name-btn${sel ? ' selected' : ''}" onclick="toggleName('${n.replace(/'/g,"\\'")}') ">${n}</button>`;
+  }).join('');
+}
+
+function toggleName(name) {
+  if (modalSelectedNames.has(name)) modalSelectedNames.delete(name);
+  else modalSelectedNames.add(name);
+  renderNameGrid();
+}
+
+function handleAddName(e) { if (e.key === 'Enter') addNewName(); }
+
+async function addNewName() {
+  const input = document.getElementById('newNameInput');
+  const name = input.value.trim();
+  if (!name || NAMES.includes(name)) { input.value = ''; return; }
+  NAMES.push(name);
+  await saveName(name);
+  input.value = '';
+  modalSelectedNames.add(name);
+  renderNameGrid();
+}
+
+async function confirmAvail() {
+  const btn = document.getElementById('availConfirmBtn');
+  const label = document.getElementById('availConfirmLabel');
+  btn.disabled = true; label.textContent = 'Saving...';
+  try {
+    const prev = avail[modalDate];
+    const toAdd = [...modalSelectedNames].filter(n => !prev.has(n));
+    const toRemove = [...prev].filter(n => !modalSelectedNames.has(n));
+    await Promise.all([
+      ...toAdd.map(n => saveAvail(n, modalDate)),
+      ...toRemove.map(n => removeAvail(n, modalDate))
+    ]);
+    avail[modalDate] = new Set(modalSelectedNames);
+    closeModal('availModal');
+    renderDateGrid();
+    updateSummary();
+    showToast('Saved! 🎄');
+  } catch(e) {
+    showToast('Error saving — please try again');
+    console.error(e);
+  } finally {
+    btn.disabled = false; label.textContent = 'Save ✓';
+  }
+}
+
+function selectCurry(name) {
+  document.getElementById('venueNameInput').value = name;
+  document.querySelectorAll('.curry-btn').forEach(b => {
+    b.classList.toggle('selected', b.textContent === name);
+  });
+}
+
+function openVenueModal() {
+  venueNominator = null;
+  document.getElementById('venueNameInput').value = '';
+  document.querySelectorAll('.curry-btn').forEach(b => b.classList.remove('selected'));
+  renderNominatorGrid();
+  document.getElementById('venueModal').classList.add('visible');
+}
+
+function renderNominatorGrid() {
+  document.getElementById('nominatorGrid').innerHTML = NAMES.map(n => {
+    const sel = venueNominator === n;
+    return `<button class="nominator-btn${sel ? ' selected' : ''}" onclick="selectNominator('${n.replace(/'/g,"\\'")}') ">${n}</button>`;
+  }).join('');
+}
+
+function selectNominator(name) { venueNominator = name; renderNominatorGrid(); }
+
+async function confirmVenue() {
+  const venueName = document.getElementById('venueNameInput').value.trim();
+  if (!venueName) { showToast('Please enter a restaurant name'); return; }
+  if (!venueNominator) { showToast('Please select your name'); return; }
+  const btn = document.getElementById('venueConfirmBtn');
+  const label = document.getElementById('venueConfirmLabel');
+  btn.disabled = true; label.textContent = 'Saving...';
+  try {
+    await saveVenue(venueName, venueNominator);
+    globalVenues.push({ name: venueName, nominator: venueNominator });
+    closeModal('venueModal');
+    renderVenueBoard();
+    renderTopPickBanner();
+    showToast(`${venueName} nominated! 🍛`);
+  } catch(e) {
+    showToast('Error saving — please try again');
+    console.error(e);
+  } finally {
+    btn.disabled = false; label.textContent = 'Nominate 🍛';
+  }
+}
+
+function closeModal(id) {
+  document.getElementById(id).classList.remove('visible');
+  modalDate = null; modalSelectedNames = new Set(); venueNominator = null;
+}
+function closeModalOutside(e, id) {
+  if (e.target === document.getElementById(id)) closeModal(id);
+}
+
+function updateSummary() {
+  const nameSet = new Set();
+  let total = 0;
+  DATES.forEach(d => { avail[d.date].forEach(n => { nameSet.add(n); total++; }); });
+  const el = document.getElementById('summaryText');
+  el.innerHTML = total === 0
+    ? "No responses yet — who's in? 🎄"
+    : `<strong>${nameSet.size}</strong> lad${nameSet.size !== 1 ? 's' : ''} responded · <strong>${total}</strong> vote${total !== 1 ? 's' : ''} cast`;
+}
+
+function copyLink() {
+  navigator.clipboard.writeText(location.href)
+    .then(() => showToast('Link copied — send it to the lads! 🎄'))
+    .catch(() => prompt('Copy this link:', location.href));
+}
+
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 2800);
+}
+
+(async () => {
+  try { await loadAll(); } catch(e) { console.error(e); }
+  finally {
+    document.getElementById('loadingOverlay').classList.add('hidden');
+    renderDateGrid();
+    renderVenueBoard();
+    renderTopPickBanner();
+    updateSummary();
+  }
+})();
+</script>
+</body>
+</html>
